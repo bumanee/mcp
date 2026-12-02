@@ -1,0 +1,10 @@
+mcp>=1.9,<2
+pydantic>=2.6,<3
+openpyxl>=3.1,<4
+python-hwpx>=2.24,<3
+starlette>=0.37
+cryptography>=42
+# 보안 수정 버전 하한(ai-budget-mcp와 동일): anyio GHSA-5p39-cfhj-2xmp·GHSA-82r6-8w77-94w6, idna GHSA-65pc-fj4g-8rjx, certifi GHSA-6q48-6c7w-9gw2
+anyio>=4.14.2
+idna>=3.15
+certifi>=2026.10.18

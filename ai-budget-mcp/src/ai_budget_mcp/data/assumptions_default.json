@@ -1,0 +1,36 @@
+{
+  "note": "가정값(견적 교체 필요). 특정 클라우드 사업자·제품과 무관한 기획용 기본값이며, 제출 전 디지털서비스몰·조달 견적으로 반드시 교체한다. 값이 이 기본값과 같으면 검토 규칙 R11이 '가정 단가 미교체'로 표시한다.",
+  "prices": {
+    "vm_4c16g":    {"label": "VM 4vCPU/16GB", "value": 200000, "unit": "원/대·월"},
+    "vm_8c32g":    {"label": "VM 8vCPU/32GB", "value": 400000, "unit": "원/대·월"},
+    "vm_16c64g":   {"label": "VM 16vCPU/64GB", "value": 800000, "unit": "원/대·월"},
+    "db_8c32g":    {"label": "관리형 DB 8vCPU/32GB", "value": 650000, "unit": "원/대·월"},
+    "block_gb":    {"label": "블록 스토리지(SSD)", "value": 100, "unit": "원/GB·월"},
+    "object_gb":   {"label": "오브젝트 스토리지", "value": 30, "unit": "원/GB·월"},
+    "backup_gb":   {"label": "백업 스토리지", "value": 50, "unit": "원/GB·월"},
+    "lb":          {"label": "로드밸런서", "value": 60000, "unit": "원/개·월"},
+    "egress_gb":   {"label": "외부 전송", "value": 100, "unit": "원/GB"},
+    "waf":         {"label": "웹방화벽(WAF)", "value": 600000, "unit": "원/월"},
+    "db_security": {"label": "DB 접근제어·암호화", "value": 400000, "unit": "원/월"},
+    "soc":         {"label": "보안관제 서비스", "value": 1000000, "unit": "원/월"},
+    "gpu_hour":    {"label": "GPU(데이터센터급) 1장", "value": 6000, "unit": "원/시간"},
+    "token_in":    {"label": "LLM 입력 토큰", "value": 2000, "unit": "원/100만토큰"},
+    "token_out":   {"label": "LLM 출력 토큰", "value": 8000, "unit": "원/100만토큰"}
+  },
+  "resources": [
+    {"name": "WEB/WAS", "spec": "VM 8vCPU/32GB", "qty": "was_count", "unit": "대", "price_key": "vm_8c32g", "grows": false, "basis": "트래픽 산정 결과"},
+    {"name": "DB(이중화)", "spec": "관리형 DB 8vCPU/32GB", "qty": "ha_min", "unit": "대", "price_key": "db_8c32g", "grows": false, "basis": "이중화"},
+    {"name": "배치·ETL(데이터 수집·매칭)", "spec": "VM 8vCPU/32GB", "qty": 1, "unit": "대", "price_key": "vm_8c32g", "grows": false, "basis": "원천 데이터 수집 배치"},
+    {"name": "분석·BI 서버", "spec": "VM 16vCPU/64GB", "qty": 1, "unit": "대", "price_key": "vm_16c64g", "grows": false, "basis": "분석·대시보드"},
+    {"name": "AI 게이트웨이·벡터DB(RAG)", "spec": "VM 8vCPU/32GB", "qty": 1, "unit": "대", "price_key": "vm_8c32g", "grows": false, "basis": "LLM 연계·검색"},
+    {"name": "개발·검증 환경", "spec": "VM 4vCPU/16GB", "qty": 3, "unit": "대", "price_key": "vm_4c16g", "grows": false, "basis": "개발·스테이징·테스트"},
+    {"name": "블록 스토리지(DB)", "spec": "SSD", "qty": "db_storage_gb_ha", "unit": "GB", "price_key": "block_gb", "grows": true, "basis": "DB 용량 × 이중화"},
+    {"name": "백업 스토리지", "spec": "", "qty": "backup_gb", "unit": "GB", "price_key": "backup_gb", "grows": true, "basis": ""},
+    {"name": "오브젝트 스토리지", "spec": "", "qty": "object_gb", "unit": "GB", "price_key": "object_gb", "grows": true, "basis": "문서·로그"},
+    {"name": "로드밸런서", "spec": "", "qty": 1, "unit": "개", "price_key": "lb", "grows": false, "basis": ""},
+    {"name": "외부 전송", "spec": "", "qty": "egress_gb", "unit": "GB", "price_key": "egress_gb", "grows": true, "basis": ""},
+    {"name": "웹방화벽(WAF)", "spec": "", "qty": 1, "unit": "식", "price_key": "waf", "grows": false, "basis": ""},
+    {"name": "DB 접근제어·암호화", "spec": "", "qty": 1, "unit": "식", "price_key": "db_security", "grows": false, "basis": "개인정보 접속기록"},
+    {"name": "보안관제", "spec": "", "qty": 1, "unit": "식", "price_key": "soc", "grows": false, "basis": ""}
+  ]
+}

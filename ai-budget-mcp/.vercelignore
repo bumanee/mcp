@@ -1,0 +1,15 @@
+# 기관 내부 자료·테스트·로컬 환경은 Vercel에 올리지 않는다
+reference
+tests
+docs
+examples
+.venv
+.git
+.pytest_cache
+__pycache__
+*.xlsx
+*.egg-info
+dist
+build
+Dockerfile
+.dockerignore

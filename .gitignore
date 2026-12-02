@@ -1,0 +1,11 @@
+# 비밀값
+.env
+.env.*
+*token*.txt
+# 실행 부산물
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.vercel/
+out/

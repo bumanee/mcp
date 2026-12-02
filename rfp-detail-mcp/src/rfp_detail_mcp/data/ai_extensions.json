@@ -1,0 +1,395 @@
+{
+  "_meta": {
+    "title": "AI 사업 특화 요구사항 — 표준 분류(SFR·PER·DAR…)에 얹는 추가 항목",
+    "version": "0.1.0",
+    "as_of": "2026-11-09",
+    "principle": "새 분류를 만들지 않고 별표 2의 표준 분류 안에 AI 항목을 넣는다(별표 2: '요구사항 분류기준은 개별 사업특성에 따라 다를 수 있음'). items는 원문 근거가 있는 것만, candidates는 2단계(최근 1년 AI RFP 수집)에서 실제 사례로 확인해야 하는 것.",
+    "sources": {
+      "AIBA": {
+        "doc": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법",
+        "edition": "법률 제21311호(2026.1.20 일부개정), 시행 2026.7.21",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법",
+        "retrieved": "2026-11-09"
+      },
+      "NIA_LLM": {
+        "doc": "공공부문 초거대 AI 도입·활용 가이드라인 2.0",
+        "edition": "2025.4, 디지털플랫폼정부위원회 발행·NIA 지원",
+        "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99953&bcIdx=27985",
+        "file": "reference/공공부문 초거대AI 도입·활용 가이드라인 2.0(2025.4).pdf",
+        "retrieved": "2026-11-09",
+        "caveat": "N2SF 부분은 국정원 초안('25.1) 인용 — 정식판 「N2SF 보안가이드라인 1.0」(2025.9, 보안통제 약 280개·정보서비스 모델 11종)이 나왔으므로 정식판 기준으로 적용"
+      },
+      "AIBA_DECREE": {
+        "doc": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 시행령",
+        "edition": "대통령령 제36580호, 시행 2026.8.20",
+        "url": "https://www.law.go.kr/법령/인공지능발전과신뢰기반조성등에관한기본법시행령",
+        "retrieved": "2026-11-10"
+      }
+    }
+  },
+  "triggers": {
+    "note": "사업계획서에서 아래 특성이 확인되면 해당 항목을 켠다.",
+    "list": [
+      {
+        "key": "generative",
+        "label": "생성형 AI(글·이미지·음성 등 생성)",
+        "basis": "AIBA 제2조5호"
+      },
+      {
+        "key": "high_impact",
+        "label": "고영향 AI 영역 해당(예: 공공서비스 자격확인·결정·비용징수 등 국가기관등의 의사결정, 채용·대출 심사 등)",
+        "basis": "AIBA 제2조4호 가~카목"
+      },
+      {
+        "key": "public_facing",
+        "label": "국민(외부 이용자)에게 제공",
+        "basis": "AIBA 제31조①(이용자 사전고지)"
+      },
+      {
+        "key": "rag",
+        "label": "RAG(검색증강생성) — 기관 보유 문서를 벡터DB로 검색",
+        "basis": "NIA_LLM 3.2.3"
+      },
+      {
+        "key": "finetune",
+        "label": "파인튜닝·사후학습 — 기관 데이터로 추가학습",
+        "basis": "NIA_LLM 3.2.3"
+      },
+      {
+        "key": "non_public_data",
+        "label": "민감(S)·기밀(C) 등급 데이터 처리",
+        "basis": "NIA_LLM 3.2.1"
+      },
+      {
+        "key": "external_llm",
+        "label": "외부(민간 클라우드·상용 API) LLM 사용",
+        "basis": "NIA_LLM 3.2.2, 3.2.4"
+      }
+    ]
+  },
+  "legal_notes": [
+    {
+      "point": "국가기관등도 '인공지능사업자'(이용사업자)가 될 수 있다 — 기관이 AI 서비스를 국민에게 제공하면 투명성 의무의 주체가 된다. 따라서 RFP에 해당 기능 구현을 요구해야 한다.",
+      "basis": "AIBA 제2조7호"
+    },
+    {
+      "point": "국가기관등이 고영향 AI 제품·서비스를 이용하려면 영향평가를 실시한 제품·서비스를 우선 고려해야 한다 → 평가항목 또는 COR에 반영 검토.",
+      "basis": "AIBA 제35조②"
+    },
+    {
+      "point": "고영향 해당 여부는 사업자가 사전 검토, 필요 시 과기정통부에 확인 요청 가능.",
+      "basis": "AIBA 제33조"
+    }
+  ],
+  "items": [
+    {
+      "id": "AI-SFR-01",
+      "category": "SFR",
+      "when": [
+        "generative",
+        "public_facing"
+      ],
+      "title": "AI 기반 운용 사전고지 기능",
+      "content": "고영향·생성형 AI를 이용한 서비스는 해당 AI에 기반해 운용된다는 사실을 이용자에게 사전에 고지하는 화면·절차를 구현한다.",
+      "basis": "AIBA 제31조①",
+      "fp_hint": "고지 화면 조회(EQ) 수준"
+    },
+    {
+      "id": "AI-SFR-02",
+      "category": "SFR",
+      "when": [
+        "generative"
+      ],
+      "title": "생성 결과물 표시 기능",
+      "content": "생성형 AI 결과물이 생성형 AI로 생성되었다는 사실을 표시한다. 실제와 구분하기 어려운 음향·이미지·영상은 이용자가 명확히 인식할 수 있는 방식으로 고지·표시한다. 기계 판독 방식이면 1회 이상 안내 문구·음성 병행(시행령 제23조②). 내부 업무 전용이면 적용 예외 가능(시행령 제23조④2).",
+      "basis": "AIBA 제31조②③, AIBA_DECREE 제23조"
+    },
+    {
+      "id": "AI-SFR-03",
+      "category": "SFR",
+      "when": [
+        "high_impact"
+      ],
+      "title": "결과 설명 기능",
+      "content": "기술적으로 가능한 범위에서 AI 최종결과, 결과 도출에 활용된 주요 기준, 학습용데이터 개요 등을 설명하는 기능을 제공한다.",
+      "basis": "AIBA 제34조①2호, 제3조②"
+    },
+    {
+      "id": "AI-SFR-04",
+      "category": "SFR",
+      "when": [
+        "high_impact"
+      ],
+      "title": "사람의 관리·감독 기능",
+      "content": "고영향 AI 결과에 대해 담당자가 검토·수정·승인하는 절차(Human-in-the-loop)를 구현한다. 자동화 대상과 사람 의사결정 대상을 구분해 업무 프로세스를 재정의한다.",
+      "basis": "AIBA 제34조①4호, NIA_LLM 3.1(p.43)"
+    },
+    {
+      "id": "AI-PER-01",
+      "category": "PER",
+      "when": [
+        "generative"
+      ],
+      "title": "LLM 응답시간 목표",
+      "content": "질의 유형별 응답시간 목표를 백분위로 정한다. 가이드 예시: 문답 서비스 90% 이상 7초 이내, 추론 서비스 90% 이상 10초 이내.",
+      "basis": "NIA_LLM p.59 SLO 예시",
+      "note": "PER 작성원칙(목표값·측정조건·예외)을 함께 적용 — rfp_standards PER.must_include"
+    },
+    {
+      "id": "AI-PER-02",
+      "category": "PER",
+      "when": [
+        "generative"
+      ],
+      "title": "동시 사용자 수용능력",
+      "content": "동시 접속 가능한 최대 사용자 수를 명시한다.",
+      "basis": "NIA_LLM p.59 SLO 예시(User Capacity)"
+    },
+    {
+      "id": "AI-DAR-01",
+      "category": "DAR",
+      "when": [
+        "rag"
+      ],
+      "title": "RAG 데이터 파이프라인",
+      "content": "수집-전처리-인덱싱-배포 프로세스를 구축 단계부터 체계화하고, 업무 특성·검색 패턴에 맞는 벡터DB를 선정한다.",
+      "basis": "NIA_LLM p.55"
+    },
+    {
+      "id": "AI-DAR-02",
+      "category": "DAR",
+      "when": [
+        "rag"
+      ],
+      "title": "문서 업데이트 주기·증분 갱신",
+      "content": "변경 주기가 짧거나 최신성이 중요한 데이터(정책 문서 등)는 업데이트 주기를 사전에 정하고 증분 업데이트로 성능 저하를 막는다.",
+      "basis": "NIA_LLM p.55"
+    },
+    {
+      "id": "AI-DAR-03",
+      "category": "DAR",
+      "when": [
+        "finetune"
+      ],
+      "title": "학습 데이터셋 구축",
+      "content": "말뭉치, 지도형 미세조정(SFT), 보상모델(RM) 등 데이터셋 구축 범위를 정한다. 개정 법률처럼 시간에 따라 모순될 수 있는 데이터는 시간정보와 연동해 학습한다.",
+      "basis": "NIA_LLM p.55"
+    },
+    {
+      "id": "AI-SER-01",
+      "category": "SER",
+      "when": [
+        "non_public_data",
+        "external_llm"
+      ],
+      "title": "데이터 보안등급(C/S/O) 분류와 통제",
+      "content": "도입 대상 업무정보를 기밀(C)·민감(S)·공개(O)로 분류하고, 등급별 위협 식별·보안통제 항목 선택·구현계획을 세운다.",
+      "basis": "NIA_LLM 3.2.1(p.47), 체크리스트 1"
+    },
+    {
+      "id": "AI-SER-02",
+      "category": "SER",
+      "when": [
+        "external_llm"
+      ],
+      "title": "생성형 AI 입력 정보 유출 차단",
+      "content": "업무 단말에서 생성형 AI에 정보 입력 시 유출을 막는 콘텐츠 필터링, AI 생성물 내 악성 URL 등 유해사이트 접근 차단 통제를 둔다. AI 서비스 계정은 업무 시스템과 분리 관리하고 계정별 권한·사용 이력을 추적·기록한다.",
+      "basis": "NIA_LLM p.48(N2SF 정보서비스 모델 해설서 인용)"
+    },
+    {
+      "id": "AI-SER-03",
+      "category": "SER",
+      "when": [
+        "rag",
+        "finetune"
+      ],
+      "title": "학습·질의 과정의 비공개 데이터 유출 방지",
+      "content": "내부 데이터 학습 및 사용자 질의 과정에서 비공개 데이터가 외부 서비스 제공자(모델)로 유출되지 않도록 설계한다.",
+      "basis": "NIA_LLM pp.46, 55"
+    },
+    {
+      "id": "AI-QUR-01",
+      "category": "QUR",
+      "when": [
+        "generative"
+      ],
+      "title": "편향·환각 검증 절차",
+      "content": "학습데이터 품질에 따른 편견·오류 가능성을 확인하고 보완하는 기술적·관리적 조치, 편향·위험 검증 절차를 둔다.",
+      "basis": "NIA_LLM p.43, p.59(윤리강령 준수 SLO)"
+    },
+    {
+      "id": "AI-COR-01",
+      "category": "COR",
+      "when": [
+        "generative",
+        "high_impact"
+      ],
+      "title": "인공지능 기본법 준수",
+      "content": "투명성 확보(제31조), 고영향 해당 여부 사전검토(제33조), 고영향 사업자 책무(제34조: 위험관리·설명·이용자보호·사람 감독·문서 보관)를 준수한다.",
+      "basis": "AIBA 제31조, 제33조, 제34조"
+    },
+    {
+      "id": "AI-COR-02",
+      "category": "COR",
+      "when": [
+        "high_impact"
+      ],
+      "title": "영향평가 실시 제품 우선 고려",
+      "content": "고영향 AI 제품·서비스를 도입하는 경우 기본권 영향평가를 실시한 제품·서비스를 우선 고려한다.",
+      "basis": "AIBA 제35조②"
+    },
+    {
+      "id": "AI-COR-03",
+      "category": "COR",
+      "when": [
+        "external_llm",
+        "non_public_data"
+      ],
+      "title": "국정원 보안성 검토",
+      "content": "도입 업무 보안등급 검토 후 국가정보원 보안성 검토를 거친다.",
+      "basis": "NIA_LLM 체크리스트 1, MOIS_GL 제8조①"
+    },
+    {
+      "id": "AI-PSR-01",
+      "category": "PSR",
+      "when": [
+        "generative"
+      ],
+      "title": "모델 운영·업데이트",
+      "content": "정기 모델 업데이트 주기와 모델 향상 주기를 정하고, 운영 중 사용자 피드백을 반영한 성능 개선·모니터링(사용 인원·횟수·트래픽·효과성)을 수행한다.",
+      "basis": "NIA_LLM pp.58-59"
+    },
+    {
+      "id": "AI-PSR-02",
+      "category": "PSR",
+      "when": [
+        "generative"
+      ],
+      "title": "사용 지침·사용자 교육",
+      "content": "AI 사용 지침을 수립하고 사용자 교육을 실시한다.",
+      "basis": "NIA_LLM p.58 표20(AI 윤리 부서), 체크리스트 5"
+    },
+    {
+      "id": "AI-PSR-03",
+      "category": "PSR",
+      "when": [
+        "external_llm"
+      ],
+      "title": "사용량·성과 정기 보고 및 해지 시 데이터 처분",
+      "content": "사용량·성과 추이 정기 보고, 계약 해지 시 데이터 처분·모델 이전 정책을 정한다.",
+      "basis": "NIA_LLM p.59 SLO 예시(Usage Data Report, Termination Policy)"
+    },
+    {
+      "id": "AI-PMR-01",
+      "category": "PMR",
+      "when": [
+        "generative"
+      ],
+      "title": "AI 성과지표 체계",
+      "content": "성과목표와 지표(투입·과정·산출·결과)를 설정하고 성과관리 도구·절차·환류 체계를 마련한다.",
+      "basis": "NIA_LLM Part4(pp.63-76), 체크리스트 6"
+    },
+    {
+      "id": "AI-SFR-05",
+      "category": "SFR",
+      "when": [
+        "generative"
+      ],
+      "title": "목적 외 질문·저신뢰 답변 예외 처리",
+      "content": "서비스 목적 밖 질문과 신뢰도가 낮은 답변은 정해진 안내문·담당자 연결 등 예외 응답으로 처리한다.",
+      "basis": "NIA RFP 관찰: 지방세 AI 상담 SFR-021·022(78.1점)"
+    },
+    {
+      "id": "AI-SFR-06",
+      "category": "SFR",
+      "when": [
+        "external_llm"
+      ],
+      "title": "외부·공통기반 LLM 장애 시 대체응답(Fallback)",
+      "content": "공통기반·외부 LLM의 SLA 위반이나 지연을 감지하면 기본 안내·이전 결과 재사용 등 대체 시나리오로 응답한다.",
+      "basis": "NIA RFP 관찰: 지방세 AI 상담 SFR-004, 디지털배움터 SYS-012"
+    },
+    {
+      "id": "AI-SFR-07",
+      "category": "SFR",
+      "when": [
+        "rag"
+      ],
+      "title": "답변 근거(출처) 표시",
+      "content": "답변에 참조 문서의 출처와 원문 링크를 함께 제시한다.",
+      "basis": "NIA RFP 관찰: 디지털배움터 SFR-006, 재정성과관리 SFR-05(Grounding)"
+    },
+    {
+      "id": "AI-PMR-02",
+      "category": "PMR",
+      "when": [
+        "generative"
+      ],
+      "title": "모델 변경·형상 관리",
+      "content": "LLM·프롬프트·RAG 데이터의 버전 변경을 형상관리 대상으로 삼고 변경 전후 성능을 비교·보고한다.",
+      "basis": "NIA RFP 관찰: 지방세 AI 상담 PMR-021"
+    },
+    {
+      "id": "AI-PMR-03",
+      "category": "PMR",
+      "when": [
+        "external_llm"
+      ],
+      "title": "토큰 사용량·예산 집행 관리",
+      "content": "사업기간 중 LLM 토큰 사용량과 비용을 계획·집계·보고한다.",
+      "basis": "NIA RFP 관찰: 디지털배움터 PMR-006, SFR-012"
+    }
+  ],
+  "candidates": {
+    "note": "원문에 정량 기준이 없어 2단계(최근 1년 AI RFP)에서 실제 사례값·표현을 모아 확정할 항목. 근거 없이 수치를 넣지 않는다.",
+    "list": [
+      {
+        "category": "PER/QUR",
+        "topic": "답변 정확도·환각률 목표값과 측정 방법(평가셋 크기, 채점 방식)",
+        "status": "관찰됨 — 정답률 90%(50문항+), 정확도 95%, 환각률 5% 미만, 근거 일치율 90%, RAGAS·G-Eval+전문가 샘플링(ai_benchmarks.json)"
+      },
+      {
+        "category": "PER",
+        "topic": "RAG 검색 정확도(Recall@k 등) 목표값",
+        "status": "부분 관찰 — 검색 '속도'(벡터 1초·통합 3초·P95 2초)는 있으나 Recall@k 같은 검색 '정확도' 수치는 0건. MCP가 새로 제안해야 할 공백"
+      },
+      {
+        "category": "TER",
+        "topic": "AI 성능 평가셋 구축·인수 테스트 방식, 레드팀(적대적 질의) 테스트",
+        "status": "부분 관찰 — 발주기관 테스트케이스 50문항, 과거 사례 10건 비교, 만족도 4.0. 레드팀은 0건"
+      },
+      {
+        "category": "ECR",
+        "topic": "GPU 서버·LLM API 사용량 산정 근거 기재 방식(→ ai-budget MCP 산정 결과와 연결)"
+      },
+      {
+        "category": "SFR",
+        "topic": "AI 기능을 FP로 셀 때 Level 3/4 분해 방식(질의응답·요약·분류 기능의 EI/EQ/EO 구분)",
+        "status": "미해결 — 우수 RFP도 AI 기능은 Level 3 수준 서술이 대부분. 3단계에서 ai-budget 카탈로그와 맞춰 설계"
+      },
+      {
+        "category": "COR",
+        "topic": "인공지능 기본법 시행령 확정 조문(표시 방법·예외, 고영향 판단 절차) 반영",
+        "status": "해결(2026-11-10) — 시행령 제23·25·27·28조 원문 반영"
+      },
+      {
+        "category": "SER",
+        "topic": "N2SF 확정본(Draft 이후) 보안통제 항목",
+        "status": "해결(2026-11-10) — 정식판 1.0(2025.9) 확인, 근거 교체(통제항목 원문 대조는 미실시)"
+      }
+    ]
+  },
+  "extension_categories": {
+    "note": "표준 15분류 밖이지만 NIA 공공AI지원 템플릿이 별도 분류로 운영하는 것",
+    "CLD": {
+      "name": "클라우드 서비스 요구사항",
+      "prefix_in_rfps": [
+        "CSR",
+        "CCR",
+        "CMR"
+      ],
+      "patterns": "data/patterns.json categories.CLD",
+      "observed": "10개 RFP·67블록(공공AI지원 템플릿 표준)"
+    }
+  }
+}

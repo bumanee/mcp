@@ -1,0 +1,15 @@
+# 서버 실행에 필요 없는 것과 로컬 전용 자료는 올리지 않는다(앞의 /는 저장소 최상위만 — src/rfp_detail_mcp/data는 필요)
+/data/
+/reference/
+/out/
+/collect/
+/analyze/
+/tests/
+/docs/
+.venv
+.git
+.pytest_cache
+__pycache__
+*.xlsx
+*.hwp
+*.hwpx

@@ -1,0 +1,54 @@
+[project]
+name = "ai-budget-mcp"
+version = "0.3.4"
+description = "공공 AI 사업 예산 기획용 MCP 서버 — 기능점수(FP)·AI 커스터마이징·클라우드/AI 이용료를 공표 기준으로 결정론적 산정"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = ["mcp", "budget", "function-point", "korea", "public-sector", "ai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Korean",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    # mcp 2.x는 FastMCP 임포트 경로가 바뀌어 1.x로 고정
+    "mcp>=1.9,<2",
+    "pydantic>=2.6,<3",
+    "openpyxl>=3.1,<4",
+    "uvicorn>=0.29",
+    "starlette>=0.37",
+    "cryptography>=42",
+    "httpx>=0.27",   # 짧은 링크 저장소(Upstash REST)
+    "redis>=5",      # 짧은 링크 저장소(REDIS_URL)
+    "certifi>=2026.10.18",   # httpx 경유. 보안 수정 하한(GHSA-6q48-6c7w-9gw2 emSign 루트 CA)
+    # 보안 수정 버전 하한(requirements.txt와 동일): anyio GHSA-5p39-cfhj-2xmp·GHSA-82r6-8w77-94w6, idna GHSA-65pc-fj4g-8rjx
+    "anyio>=4.14.2",
+    "idna>=3.15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pycel>=1.0b30"]
+
+[project.scripts]
+ai-budget-mcp = "ai_budget_mcp.server:main"
+
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_budget_mcp"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["reference/", "tests/fixtures/", ".venv/", "*.xlsx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# pycel(엑셀 수식 재계산 검증, 테스트 전용)이 Python 3.12에서 지원 종료 예정인 ast.Str를 써서 수식마다 경고 2건을 낸다
+# (test_xlsx에서 약 3,800건). 최신판(1.0b30)도 같아 경고만 가린다. 서버 코드와는 무관하다.
+# Python 3.14에서는 ast.Str가 없어져 pycel 검증이 깨질 수 있다 — 그때는 pycel 갱신 또는 대체가 필요하다.
+filterwarnings = [
+    "ignore:ast.Str is deprecated:DeprecationWarning:pycel",
+    "ignore:Attribute s is deprecated:DeprecationWarning:ast",
+]

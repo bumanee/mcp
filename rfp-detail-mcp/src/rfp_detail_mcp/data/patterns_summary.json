@@ -1,0 +1,4678 @@
+{
+ "_meta": {
+  "built": "2026-11-09",
+  "source": "NIA 입찰공고 1년치 AI RFP 35건(작성표 보유)",
+  "top_lineages": [
+   "29510",
+   "29549",
+   "29575",
+   "29619",
+   "29742",
+   "NIA 공공AI지원 템플릿"
+  ],
+  "note": "top_lineages = 우수 RFP(75점+) 중 해당 패턴을 쓴 독립 계열 수. 같은 템플릿 RFP는 1개로 센다.",
+  "unassigned": 113,
+  "note2": "수집 RFP 원문 발췌는 넣지 않았다(로컬 data/patterns.json에만 있음). 사례는 사업명·요구사항 ID·공고 링크로만 가리킨다."
+ },
+ "categories": {
+  "SFR": [
+   {
+    "id": "SFR.biz",
+    "label": "업무 기능(기관 고유 업무)",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 15,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "시스템 구축 단계별 결과물"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-035",
+      "name": "데이터 플랫폼 – 신뢰기반 레이크하우스 구축 - 통합저장구조",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-013",
+      "name": "마이데이터 매핑",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.admin",
+    "label": "관리자 기능·대시보드·통계",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 9,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "설계서",
+     "프로그램소스",
+     "완료보고서",
+     "시스템 설계서",
+     "사용자 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-011",
+      "name": "개발 플랫폼 관리 시스템 및 관리자 대시보드 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-067",
+      "name": "VDI 포탈(관리자) 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "SFR.llm_routing",
+    "label": "LLM 연계·선택·라우팅(멀티 LLM)",
+    "ai_specific": true,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "AI운영체계(LLMOps) 업무운영 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-037",
+      "name": "AI플랫폼 – LLMOps과 AI Agent기반 학습 및 개발 파이프라인 기능",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-002",
+      "name": "지능형 멀티 LLM 오케스트레이션 및 하이브리드 라우팅 엔진",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.multimodal",
+    "label": "멀티모달·음성(STT/TTS)·VLM·이미지",
+    "ai_specific": true,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 구축 단계별 결과물",
+     "기능설계서",
+     "음성 입력 UI",
+     "UX 설계서",
+     "STT 엔진 선정 및 성능 평가 보고서",
+     "요구사항정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-026",
+      "name": "이미지·텍스트 자동 판동",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "SFR-13",
+      "name": "심사․심의․검토 업무 자동화 > 회의록 작성(음성변환)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "SFR.agent",
+    "label": "AI 에이전트·워크플로",
+    "ai_specific": true,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 9,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "관련 설계",
+     "구축 산출물",
+     "시스템설계서",
+     "설계서",
+     "프로그램소스"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "SFR-09",
+      "name": "심사․심의․검토 업무 자동화 > 제출서류검토 Agnet 개발",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-026",
+      "name": "[공무원 업무지원] 공무원용 AI 에이전트 기능",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SFR.monitoring",
+    "label": "서비스·시스템 모니터링(APM)",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "요구사항정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-063",
+      "name": "클라우드 플랫폼 – 인프라관리 - 모니터링",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-016",
+      "name": "서비스 가용성 및 실시간 성능 모니터링 시스템 (APM)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.external_link",
+    "label": "외부 시스템 연계·Open API",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 9,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과서",
+     "설계 산출물",
+     "요구사항정의서",
+     "설계서",
+     "프로그램소스",
+     "완료보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-025",
+      "name": "데이터 플랫폼 – 데이터 연계·수집 기능",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-014",
+      "name": "묶음정보 연계 및 자격조건 매칭·판정",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.privacy",
+    "label": "개인정보 비식별화·최소수집·파기",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 구축 단계별 결과물",
+     "요구사항정의서",
+     "화면설계서",
+     "완료보고서",
+     "개인정보 연계 체계 정의서",
+     "개인정보 연계 협의체 운영 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-034",
+      "name": "데이터 플랫폼 – 데이터 가공 - 비식별화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-011",
+      "name": "본인정보 최소화 수집",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.rag_pipeline",
+    "label": "RAG 파이프라인·문서 검색",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 구축 단계별 결과물",
+     "RAG 시스템 운영자 매뉴얼",
+     "기능설계서",
+     "RAG 시스템 흐름도‧개념도‧운영자 매뉴얼",
+     "VectorDB",
+     "GraphDB 운영자 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-010",
+      "name": "[대국민 AI 상담] RAG 기반 문서 검색 시스템 구현 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-029",
+      "name": "데이터 플랫폼 – 데이터 가공 -벡터 DB 및 프롬프트 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "SFR.auth_user",
+    "label": "인증·사용자·권한 관리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "시스템 구축 단계별 결과물",
+     "프로그램 소스"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-005",
+      "name": "메인 포털 관리 - 권한 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-004",
+      "name": "전자서명인증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.ui",
+    "label": "반응형 웹·UI/UX",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "시스템 구축 단계별 결과물"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-016",
+      "name": "메인포털 - 프로젝트 관리 - 프로젝트 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-009",
+      "name": "업무포털 기능 개선",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.answer_verify",
+    "label": "답변 검증·근거 제시(Grounding·출처)",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "설계서",
+     "프로그램소스",
+     "완료보고서",
+     "AI 챗봇 운영자 매뉴얼",
+     "설명가능성 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-022",
+      "name": "[대국민 AI 상담 서비스] 신뢰도 기반 예외 응답 처리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "SFR-05",
+      "name": "데이터 기반 답변 통제(Grounding) 기능",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "SFR.gen_doc",
+    "label": "문서·보고서·답변 초안 자동 생성·요약",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "제안요청서 초안 생성",
+     "업무 가이드",
+     "제안요청서 요약 생성 및 가이드",
+     "추천 알고리즘 설계서",
+     "전파문안 템플릿",
+     "문안생성 기능 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "SFR-005",
+      "name": "제안요청서 초안 자동 생성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "SFR-04",
+      "name": "전문가 검토 의견 생성 모듈",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "SFR.data_analysis",
+    "label": "AI 데이터 분석(Text-to-SQL·인사이트)",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 예측모델 설계서",
+     "학습데이터 명세서",
+     "모델 성능평가서",
+     "위험도 산정 로직 정의서",
+     "위험등급 기준표",
+     "시나리오 검증 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-011",
+      "name": "메인 포털 활용 - 데이터 분석 성과 반출 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SFR-007",
+      "name": "AI 기반 분석 지원 기능 제공(위험도 분석 포함)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "SFR.semantic_search",
+    "label": "의미 기반 통합검색",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "설계서",
+     "프로그램소스",
+     "완료보고서",
+     "시스템 구축 단계별 결과물",
+     "추천 알고리즘 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "SFR-14",
+      "name": "심사․심의․검토 업무 자동화 > 지능형 검색 지원 서비스",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-015",
+      "name": "메인 포털 – 통합검색",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "SFR.conv_log",
+    "label": "대화 이력·세션 로그 관리",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "RAG 시스템 운영자 매뉴얼",
+     "AI 챗봇 운영자 매뉴얼",
+     "세션 관리 데이터베이스 설계서",
+     "히스토리 검색 로직 정의서",
+     "분석 산출물",
+     "설계 산출물"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-064",
+      "name": "클라우드 플랫폼 - 서비스 관리 - 로그 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-007",
+      "name": "대화형 서비스 내비게이션 및 히스토리 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.gov_ai_base",
+    "label": "범정부 AI 공통기반 연계·활용",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "시스템설계서",
+     "소스코드",
+     "단위테스트결과서",
+     "DB설계서",
+     "화면설계서(UI"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-052",
+      "name": "클라우드플랫폼 – 공통기반 서비스 – 로컬 미러링",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-023",
+      "name": "범정부 AI 공통기반 서비스 활용",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "SFR.notify",
+    "label": "알림·발송(SNS·문자)",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 구축 단계별 결과물",
+     "추론 로그 가시화 설계서",
+     "실시간 상태 메시지 정의서",
+     "SNS 공유 카드 설계서",
+     "확산 추적 분석 설계서",
+     "알림 정책 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SFR-024",
+      "name": "혜택 정보 통합·알림·추천",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-008",
+      "name": "추론·답변 과정 시각화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.token_cost",
+    "label": "토큰·비용·크레딧 관리",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "모델별 단가 관리 테이블"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-017",
+      "name": "메인포털 – 크레딧 신청 및 조회",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-012",
+      "name": "실시간 토큰 거버넌스 및 예산 최적화 관리 시스템",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.chat_service",
+    "label": "대국민·업무용 AI 상담·챗 서비스",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 챗봇 운영자 매뉴얼",
+     "RAG 구성",
+     "정확도 평가 지표",
+     "세액 계산 로직 정의서",
+     "AI 상담 세액 계산 기능 설계서",
+     "사용자 교육 매뉴얼(VOD 포함)"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "SFR-010",
+      "name": "조달규정 상담챗 서비스",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-018",
+      "name": "지능형 AI 헬프데스크 및 대국민 온보딩 가이드",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.out_of_scope",
+    "label": "목적 외 질문·예외 응답 처리",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 챗봇 운영자 매뉴얼",
+     "요구사항정의서",
+     "설계서",
+     "프로그램소스",
+     "완료보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-021",
+      "name": "[대국민 AI 상담 서비스] 시스템 목적 외 질문 예외처리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SFR.guardrail",
+    "label": "AI 가드레일·응답 품질 통제·필터링",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "망 간 데이터 흐름도",
+     "개인정보 필터링 규칙 정의서",
+     "망연계 데이터 인터페이스 규격서",
+     "AI 가드레일 가이드라인",
+     "응답 품질 평가 리포트",
+     "사용자 피드백 분석 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-020",
+      "name": "망 간 안전한 데이터 연동 및 가드레일 제어",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.common",
+    "label": "개발 공통사항(공통 개발 요건)",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항 정의서",
+     "단계별 개발 산출물",
+     "소스코드(개발환경 포함) 산출물",
+     "아키텍처 설계서",
+     "MSA 전환 설계서",
+     "기능구조도"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-002",
+      "name": "[서비스 공통] 기능 개발 공통 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SFR.sla_fallback",
+    "label": "공통기반 SLA 준수·Fallback(대체응답)",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SFR-004",
+      "name": "[서비스공통] 공통기반 SLA 준수 및 Fallback 처리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SFR.prompt",
+    "label": "프롬프트 관리·가이드·템플릿",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "상황별 가이드 프롬프트 DB 명세서",
+     "프롬프트 주입 로직 정의서",
+     "시맨틱 캐싱 알고리즘 명세서",
+     "프롬프트 템플릿 카탈로그",
+     "보안 필터링 키워드 DB"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SFR-017",
+      "name": "프롬프트 가속기 및 시맨틱 캐싱 시스템",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SFR.sllm",
+    "label": "도메인 특화 모델(sLLM)·학습·튜닝",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "분석 산출물",
+     "설계 산출물",
+     "구현 산출물",
+     "테스트 결과서",
+     "프로그램 소스",
+     "기본 모델 반입 가이드"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SFR-042",
+      "name": "AI 플랫폼 – 학습/추론 - AI모델 실험/학습/튜닝",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   }
+  ],
+  "PER": [
+   {
+    "id": "PER.response",
+    "label": "응답시간(시스템·서비스)",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능 테스트 계획서",
+     "성능시험결과서",
+     "결과서",
+     "성능시험계획서",
+     "성능 테스트 결과서",
+     "SW 통합 및 테스트 기술서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PER-003",
+      "name": "오류 응답시간",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PER-01",
+      "name": "처리 속도 및 응답 시간 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "PER.availability",
+    "label": "가용성·안정성·서비스 수준",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능지표 정의서",
+     "결과서",
+     "요구사항정의서",
+     "시스템운영매뉴얼",
+     "장애대응 절차서",
+     "성능 테스트 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PER-05",
+      "name": "가용성(Availability) 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "PER-004",
+      "name": "시스템 안정성 확보 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "PER.ai_quality",
+    "label": "AI 응답 정확도·환각·답변 품질 지표",
+    "ai_specific": true,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능테스트 계획서",
+     "결과서",
+     "모델 품질 평가 보고서",
+     "환각률 측정 및 개선 결과서",
+     "보안 가드레일 테스트 시나리오",
+     "성능지표 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PER-005",
+      "name": "정확도·환각률·응답품질·지연시간 성능 기준 제시 및 달성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PER-004",
+      "name": "AI 모델 답변 품질 및 신뢰성 지표 달성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PER.concurrency",
+    "label": "동시접속·동시처리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능 시험 계획서",
+     "성능 시험 결과보고서",
+     "성능시험계획서",
+     "성능시험결과서",
+     "부하 테스트 계획서",
+     "결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "PER-007",
+      "name": "동시 접속 기준 사용자 수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "PER-002",
+      "name": "동시접속 처리 기능 제공 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "PER.throughput",
+    "label": "처리량·대용량·실시간 처리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과서",
+     "작업 계획서",
+     "요구사항정의서",
+     "성능테스트계획서",
+     "성능테스트결과서",
+     "성능테스트 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PER-02",
+      "name": "처리량(Throughput) 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PER-003",
+      "name": "처리량",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PER.general",
+    "label": "성능 일반",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능시험계획서",
+     "성능시험결과서",
+     "성능 시험 계획서",
+     "사업수행계획서",
+     "월간 운영보고서",
+     "보안관리계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PER-001",
+      "name": "성능일반",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PER-001",
+      "name": "성능 일반사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PER.warning",
+    "label": "성능 지연 사전경고·보완대책·모니터링",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능 시험 계획서",
+     "성능 시험 결과보고서",
+     "성능시험계획서",
+     "성능시험결과서",
+     "성능 테스트 결과서",
+     "조치결과보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PER-08",
+      "name": "성능 요구사항 > 성능 모니터링 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "PER-010",
+      "name": "기능 수행 지연에 대한 사전 경고",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "PER.page",
+    "label": "페이지 디스플레이 시간",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능 시험 계획서",
+     "성능 시험 결과보고서",
+     "성능 테스트 계획서",
+     "성능 테스트 결과서",
+     "오류 정의",
+     "조치 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PER-004",
+      "name": "웹페이지 디스플레이 시간",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PER-003",
+      "name": "페이지 디스플레이 시간",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PER.ai_latency",
+    "label": "AI 응답시간·스트리밍·토큰 처리",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "토큰 최적화 알고리즘 명세서",
+     "비용 효율화 성과 분석 보고서",
+     "캐시 성능 측정 결과서",
+     "TTFT 측정 결과 보고서",
+     "사용자 체감 품질(QoE) 평가 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PER-007",
+      "name": "스트리밍 응답 및 체감 속도 최적화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "PER-01",
+      "name": "분석 결과 응답 시간",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "PER.capacity",
+    "label": "동적·정적 용량",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항정의서",
+     "시스템아키텍처설계서",
+     "성능테스트 계획서",
+     "결과서",
+     "성능테스트결과서",
+     "장비도입계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PER-03",
+      "name": "동적 용량(Dynamic Capacity) 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PER-004",
+      "name": "자원 사용량",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PER.cloud",
+    "label": "클라우드 성능·탄력적 확장",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "디바이스별 성능 테스트 결과서",
+     "웹 표준 준수 자가진단서",
+     "단말기별 호환성 매트릭스",
+     "벡터 검색 성능 테스트 결과서",
+     "데이터 인덱싱 부하 분석 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PER-005",
+      "name": "디바이스별 서비스 성능 균등성 보장",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   }
+  ],
+  "ECR": [
+   {
+    "id": "ECR.cloud_infra",
+    "label": "클라우드 기반 인프라 구성 방안",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "설치결과서",
+     "사업수행계획서",
+     "설치계획서",
+     "클라우드",
+     "인프라 아키텍처 구성도",
+     "라이선스증서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "ECR-001",
+      "name": "디지털배움터 연동형 SSO 및 통합 세션 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-026",
+      "name": "PaaS 가상화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "ECR.gpu",
+    "label": "GPU 서버·추론 가속 인프라",
+    "ai_specific": true,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "장비 도입계획서",
+     "시스템아키텍처설계서",
+     "GPU 인프라 구성도",
+     "GPU 자원 할당 정책서",
+     "추론 성능 벤치마크 결과 보고서",
+     "GPU 서버 구성 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-010",
+      "name": "GPU클러스터 서버",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "ECR-01",
+      "name": "GPU 서버",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "ECR.sw_common",
+    "label": "S/W 공통·도입 요건",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "설치계획서",
+     "설치결과서",
+     "사업수행계획서",
+     "단계별 산출물",
+     "정품 및 AS관계를 확인할 수 있는 서류",
+     "라이선스증서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-002",
+      "name": "SW공통요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "ECR-02",
+      "name": "오픈소스 SW 도입",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "ECR.etc",
+    "label": "아키텍처·기타 인프라",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성과계획서",
+     "개방데이터 비즈니스 시나리오 정의서",
+     "비즈니스 모델",
+     "설치계획서",
+     "설치결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-016",
+      "name": "통합콘솔",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "ECR-001",
+      "name": "인프라 구성 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "ECR.ha",
+    "label": "이중화·부하분산·확장성·가용성",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "인프라 확장 및 가용성 설계서",
+     "설치결과서",
+     "시험운영결과 보고서",
+     "CD 파이프라인 설계서",
+     "무중단 배포 시나리오 정의서",
+     "IaC 구성 스크립트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-004",
+      "name": "시스템 이중화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SYS-007",
+      "name": "서비스 중단 없는 무중단 배포(CI/CD) 및 자동화 환경 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "ECR.hw_common",
+    "label": "H/W 공통 요건",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "설치결과서",
+     "설치계획서",
+     "사업수행계획서",
+     "정품 공급 및 규격 증명서",
+     "신품 제공 확약서",
+     "AS 확약서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-011",
+      "name": "AI 플랫폼 물리저장소 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "ECR-001",
+      "name": "장비 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     }
+    ]
+   },
+   {
+    "id": "ECR.network_sec",
+    "label": "네트워크·보안 장비(FW·WAF·IPS)",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "설치계획서",
+     "설치결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-012",
+      "name": "네트워크 장비 구성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "ECR.backup_dr",
+    "label": "백업·재해복구(DR)",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "CD 파이프라인 설계서",
+     "무중단 배포 시나리오 정의서",
+     "IaC 구성 스크립트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SYS-006",
+      "name": "데이터 백업 및 비상시 재해 복구(DR) 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "ECR.vdi",
+    "label": "VDI",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "설치계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "ECR-029",
+      "name": "VDI 장비 및 기능 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   }
+  ],
+  "CLD": [
+   {
+    "id": "CLD.sla",
+    "label": "클라우드 서비스 품질목표(SLA)·운영",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시험 운영계획",
+     "결과서",
+     "클라우드 서비스 계획 및 결과서",
+     "월간 운영보고서",
+     "사업수행계획서",
+     "클라우드 표준운영"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "CSR-004",
+      "name": "클라우드 서비스 품질목표 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "CSR-04",
+      "name": "클라우드 서비스 품질목표 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "CLD.common",
+    "label": "클라우드 서비스 공통",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "CSP 제공 기능 설명서",
+     "클라우드 이용지원 계획서",
+     "보안증서",
+     "클라우드 서비스 수준계약서(SLA)",
+     "클라우드 활용 및 공통기반 연계 계획서",
+     "연계 구성도 및 운영 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "CSR-001",
+      "name": "클라우드 서비스 공통 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "CSR-01",
+      "name": "클라우드 서비스 공통 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "CLD.security",
+    "label": "클라우드 보안관리",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "취약점 점검 계획서",
+     "취약점 점검 결과 보고서",
+     "취약점 결과 보고서",
+     "보안관제 비상연락망",
+     "서비스수준협약서(SLA)",
+     "보안대책 계획"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "CSR-007",
+      "name": "클라우드 컴퓨팅 서비스 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "CSR-07",
+      "name": "클라우드 컴퓨팅 서비스 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "CLD.native",
+    "label": "클라우드 네이티브(환경구성·기술 적용)",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "기능정의서",
+     "설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "CSR-006",
+      "name": "관리 환경 구성 방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "CSR-06",
+      "name": "관리 환경 구성 방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "CLD.gpu",
+    "label": "LLM 전용 추론 인프라·GPU 가상화",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "CSR-02",
+      "name": "대규모 VLM·LLM 전용 고성능 추론 및 통합 제어 인프라 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "CLD.etc",
+    "label": "클라우드 인프라 기타",
+    "ai_specific": false,
+    "top_lineages": 0,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "운영매뉴얼(서비스 매뉴얼",
+     "CSP 제공 기능 설명서 포함)",
+     "시스템 규모산정 가이드",
+     "클라우드 서비스 명세(과금기준 포함)",
+     "클라우드 시스템 구성도",
+     "클라우드 이용지원 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고(재공고)] 범정부 인공지능 공통기반 구현(2차)",
+      "req_id": "CCR-004",
+      "name": "클라우드 서비스 상시 모니터링",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29905"
+     },
+     {
+      "rfp": "[조달입찰공고] (재공고) NPU 기반 범정부 AI 서비스 구현",
+      "req_id": "CCR-004",
+      "name": "클라우드 서비스 상시 모니터링",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=30033"
+     }
+    ]
+   }
+  ],
+  "INR": [
+   {
+    "id": "INR.sys_if",
+    "label": "시스템 인터페이스·대내외 연계",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "인터페이스 설계서",
+     "메뉴구성도",
+     "사용자화면 정의서",
+     "SW개발방법론에 따른 개발 산출물",
+     "사용자 인터페이스 설계서",
+     "API 명세서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "SIR-006",
+      "name": "시스템 연계 모듈",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "INR-01",
+      "name": "시스템 인터페이스 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "INR.ui_basic",
+    "label": "사용자 인터페이스 기본 구성·화면",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 11,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사용자 인터페이스 설계서",
+     "UX 스토리보드",
+     "통합 대시보드 프론트엔드 웹 소스코드",
+     "컴포넌트 간 컨 텍스트 유지 설계서",
+     "LLM-RAG 파이프라인 인터페이스 연계서",
+     "사용자 인터페이스 구성요건"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "UIR-015",
+      "name": "정책 지원 및 성과 분석을 위한 운영자 통계 UI",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "SIR-001",
+      "name": "사용자 인터페이스 기본 구성 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     }
+    ]
+   },
+   {
+    "id": "INR.access",
+    "label": "접근성·호환성(웹·브라우저·디바이스)",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "웹접근성 점검 보고서",
+     "웹호환성 점검 보고서",
+     "UX 디자인 가이드라인",
+     "웹 접근성 검토 보고서",
+     "멀티모달(음성) 인터페이스 설계서",
+     "디바이스별(PC"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "UIR-007",
+      "name": "멀티 디바이스(PC/모바일/키오스크) 호환성 및 공용 보안 UI",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "SIR-004",
+      "name": "접근성 및 호환성 준수 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "INR.ai_ui",
+    "label": "AI 전용 UI(대화형·추론 시각화·피드백·프롬프트 템플릿)",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사용자 인터페이스 설계서",
+     "LLM-RAG 파이프라인 인터페이스 연계서",
+     "백엔드 데이터 컨트롤러 소스코드",
+     "아이콘 및 컴포넌트 정의서",
+     "추론 상태 인터페이스 상세 설계서",
+     "스트리밍 인터랙션 가이드"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "SIR-001",
+      "name": "주민케어 AI 서비스 화면 구성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "UIR-002",
+      "name": "사용자 중심 대화형 인터페이스(Chat UI) 고도화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "INR.usability",
+    "label": "사용자 편의·친화·작업 효율",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사용자 인터페이스 설계서",
+     "온보딩 시나리오 정의서",
+     "영상) 목록",
+     "사용자 퀵 매뉴얼 설계서",
+     "마이페이지 레이아웃 설계서",
+     "개인별 환경 설정 항목 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "SIR-004",
+      "name": "작업의 효율성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "UIR-016",
+      "name": "운영 효율성 극대화를 위한 통합 관리자 콘솔 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "INR.std_module",
+    "label": "표준 연계모듈·개발표준",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "공통 API 표준서",
+     "오류코드 정의서",
+     "장애처리 절차서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "INR-003",
+      "name": "인터페이스 개발 표준 준수 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "INR.network",
+    "label": "망 간 연계·망분리 대응",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "통합 모니터링 시스템 구성도",
+     "망 간 제어 API 명세서",
+     "보안 감사 로그 규격서",
+     "클라우드 망 간 RAG 데이터 흐름도",
+     "데이터 동기화 API 명세서",
+     "전송 무결성 검증 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SIR-006",
+      "name": "망 간 통합 감사 로그 및 추적 인터페이스",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "INR.etc",
+    "label": "기타 인터페이스",
+    "ai_specific": false,
+    "top_lineages": 0,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "차단기 인터페이스 설계서",
+     "표준 메시지 명세서",
+     "구별 연계시험 결과서",
+     "모바일 하이브리드 웹앱 소스코드",
+     "Websocket 실시간 게이트웨이 설계서",
+     "계정 동기화 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "INR-002",
+      "name": "이기종 차단기 상태정보 수신 인터페이스",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고] (긴급) AI학습용데이터 통합제공시스템 구축",
+      "req_id": "IR-003",
+      "name": "UX/UI 플로우 차트 설계 요구 사항 세부 내용",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29628"
+     }
+    ]
+   }
+  ],
+  "DAR": [
+   {
+    "id": "DAR.structure",
+    "label": "데이터 구조 설계·검증·관리",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 17,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "가이드 등)",
+     "데이터 주제영역 정의서",
+     "데이터 구조관리 방안(매뉴얼",
+     "데이터 구조 설계 기준",
+     "데이터(개념",
+     "물리) 모델 설계서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-004",
+      "name": "데이터 구조 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "DAR-004",
+      "name": "데이터 구조",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "DAR.standard",
+    "label": "데이터 표준 수립·준수·관리",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 14,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "도메인",
+     "데이터 표준 관리 방안(매뉴얼",
+     "가이드 등)",
+     "데이터 표준 사전(용어",
+     "코드)",
+     "코드) 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "DAR-002",
+      "name": "데이터 표준 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-002",
+      "name": "데이터 표준 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "DAR.governance",
+    "label": "데이터 관리체계·메타데이터·개방",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 11,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "데이터(표준",
+     "결과서",
+     "값) 관리 매뉴얼",
+     "연계 데이터 관리 매뉴얼",
+     "메타데이터 현행화 결과",
+     "데이터 개방 지원 방안 계획"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-007",
+      "name": "데이터 관리체계 수립",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "DAR-006",
+      "name": "데이터 개방 및 메타데이터 관리체계",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "DAR.security",
+    "label": "데이터 암호화·보안·격리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI정보화사업 보안성검토 체크리스트 결과",
+     "데이터 보안 관리 지침서",
+     "개인정보 영향평가 대응 보고서",
+     "개인정보 비식별화 조치 결과 보고서",
+     "개인정보비식별화적합성검증계획",
+     "데이터 보호 설계서 암호화 적용 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-015",
+      "name": "데이터 보안 및 프라이버시 보호(비식별화 저장)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "DAR-001",
+      "name": "개인정보보호법 등 관련지침에 따른 데이터 보안 적용",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "DAR.build",
+    "label": "구축 대상 데이터·연계 범위",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "검증 보고서 ○ 오류",
+     "데이터 수집 연계 인터페이스 정의서(EAI",
+     "FEP 규격)",
+     "실시간 데이터 스키마 정의서",
+     "지식DB 데이터 사전",
+     "데이터 임베딩 로그 및 인덱싱 가이드"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "DAR-001",
+      "name": "실시간 계측 및 인프라 데이터 연계",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "DAR-001",
+      "name": "데이터 구축 대상 및 연계 범위",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "DAR.etc",
+    "label": "기타 데이터",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "검증 보고서 ○ 오류",
+     "메타데이터 표준 관리 항목 정의서",
+     "요구사항 정의서",
+     "현황분석서",
+     "경연용 문제정의서",
+     "침수이력 정제 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "DAR-003",
+      "name": "데이터 오너쉽 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "DAR-04",
+      "name": "데이터 및 시스템 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "DAR.value_check",
+    "label": "데이터 값·정합성 검증",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과서",
+     "데이터 값 검증 방안",
+     "업무규칙(BR) 정의서",
+     "이관 데이터 검증 계획",
+     "데이터 값 진단 계획",
+     "데이터 값 개선방안"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-006",
+      "name": "데이터 값 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "DAR-011",
+      "name": "이관 데이터 값 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     }
+    ]
+   },
+   {
+    "id": "DAR.ai_dataset",
+    "label": "AI 학습·평가 데이터셋(합성·편향 검증 포함)",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "DB설계서(ERD)",
+     "AI데이터 품질관리 계획서",
+     "검증 보고서 ○ 오류",
+     "데이터 관리체계 정의서",
+     "AI데이터 품질검증",
+     "조치 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-017",
+      "name": "AI 윤리 및 답변 편향성 검증 데이터셋 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "DAR-007",
+      "name": "AI 데이터셋",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "DAR.quality",
+    "label": "데이터 품질",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "개선과제 정의서",
+     "데이터 품질개선 계획서",
+     "품질진단계획서",
+     "품질진단보고서",
+     "업무규칙정의서",
+     "가이드 등)"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "DAR-011",
+      "name": "데이터 품질 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "DAR-05",
+      "name": "데이터 품질",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "DAR.rag_kb",
+    "label": "RAG 지식베이스·벡터DB 구축",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "데이터 정의서",
+     "원본 및 가공 데이터",
+     "활용데이터(융합데이터",
+     "학습데이터 등)",
+     "데이터 전처리 가이드 및 결과서",
+     "데이터 전처리 및 청킹 전략 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-010",
+      "name": "AI Agent 및 RAG 특화 데이터 전처리 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "DAR-01",
+      "name": "성과관리 지식 베이스(Vector DB) 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "DAR.log",
+    "label": "로그·사용량 데이터 관리",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "실증로그 데이터 설계서",
+     "로그관리 정책",
+     "예산 정산 데이터베이스 스키마 정의서",
+     "캐싱 데이터 관리 정책서",
+     "토큰 결산 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "DAR-013",
+      "name": "사업비 정산 및 토큰 사용량 로그 데이터 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "DAR.migration",
+    "label": "이관 데이터 검증·이행",
+    "ai_specific": false,
+    "top_lineages": 0,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "데이터 구조 산출물",
+     "데이터이관계획서",
+     "마이그레이션결과서",
+     "정합성검증서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] (긴급) AI학습용데이터 통합제공시스템 구축",
+      "req_id": "DTR-004",
+      "name": "데이터 이관 및 마이그레이션 요구 사항 세부 내용",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29628"
+     },
+     {
+      "rfp": "[사전규격공개] 화학물질 안전정보 AI 학습 데이터 개방",
+      "req_id": "DAR-004",
+      "name": "데이터 이관 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29388"
+     }
+    ]
+   }
+  ],
+  "TER": [
+   {
+    "id": "TER.strategy",
+    "label": "테스트 전략·계획·공통",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 13,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과서",
+     "통합 테스트 계획서",
+     "메타데이터 현행화 결과서",
+     "메타데이터 관리 방안(매뉴얼",
+     "가이드 등)",
+     "테스트 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-001",
+      "name": "테스트 일반",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-001",
+      "name": "전주기 통합 테스트 체계 수립 및 품질 거버넌스 운영",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "TER.unit",
+    "label": "단위 테스트",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "단위 테스트 계획서",
+     "단위 테스트 시나리오 및 케이스",
+     "단위 테스트 결과서",
+     "테스트 계획",
+     "단위시험 결과서",
+     "코드 커버리지 리포트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-002",
+      "name": "코드 무결성 확보를 위한 자동화 기반 단위 테스트 수행",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-002",
+      "name": "단위테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "TER.integration",
+    "label": "통합 테스트",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "통합 테스트 계획서",
+     "통합 테스트 시나리오 및 케이스",
+     "통합 테스트 결과서",
+     "단위테스트 결과",
+     "통합 시스템 테스트 시나리오 및 결과보고서",
+     "AI 모델 성능 성과지표 측정 확인서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "TER-006",
+      "name": "통합 테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "TER-003",
+      "name": "통합테스트 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "TER.acceptance",
+    "label": "인수·사용자 수용 테스트",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "검사기준서",
+     "인수 테스트 계획서",
+     "결과서",
+     "시스템(성능) 테스트 결과",
+     "현장 현업 인력 사용성 검수 조서",
+     "단말기별 상호운용성 호환성 테스트 리포트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-009",
+      "name": "사용자 수용 테스트 및 서비스 적합성 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "TER-005",
+      "name": "시나리오 기반 인수테스트 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "TER.system",
+    "label": "시스템·어플리케이션·환경 테스트",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 테스트 계획서",
+     "시스템 테스트 결과서",
+     "통합테스트 결과",
+     "인프라 연계 기술 테스트 기술서",
+     "성능 및 부하 테스트 결과보고서",
+     "웹 화면 UI"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-010",
+      "name": "운영 환경 이전 및 시스템 안정성 전환 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "TER-007",
+      "name": "시스템 테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "TER.perf",
+    "label": "성능·부하 테스트",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "성능테스트계획서",
+     "성능테스트결과서",
+     "부하테스트계획서",
+     "부하테스트결과서",
+     "가용성 테스트 계획서",
+     "가용성 테스트 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-004",
+      "name": "성능 및 부하테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-004",
+      "name": "대규모 트래픽 대응을 위한 성능 및 부하 테스트 수행",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "TER.recovery",
+    "label": "장애·백업 복구·DR 테스트",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템 테스트 계획서",
+     "장애복구 테스트 결과서",
+     "가용성 테스트 계획서",
+     "백업 복구 테스트 결과서",
+     "시험평가계획서",
+     "시험평가 결과 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-005",
+      "name": "장애 및 백업 복구테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "TER-008",
+      "name": "장애복구 테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     }
+    ]
+   },
+   {
+    "id": "TER.rag_quality",
+    "label": "RAG 검색 정확도·응답 품질 테스트",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "할루시네이션 발생률 및 유형 분석 리포트",
+     "윤리 가이드라인 준수 확인서",
+     "테스트계획서",
+     "테스트결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-008",
+      "name": "AI 모델 답변 품질 및 지식 정합성 평가",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "TER-004",
+      "name": "RAG 기반 검색 정확도 및 응답 품질 테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "TER.ai_cert",
+    "label": "생성형 AI 신뢰성 검·인증·벤치마킹",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시험평가계획서",
+     "시험평가 결과 보고서",
+     "벤치마킹 테스트 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-007",
+      "name": "벤치마킹 테스트 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "TER-003",
+      "name": "생성형 AI 신뢰성 검‧인증 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "TER.pilot",
+    "label": "시범운영·실증",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시험평가계획서",
+     "시험평가 결과 보고서",
+     "시범운영계획서",
+     "시범운영결과서",
+     "개선반영내역서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "TER-008",
+      "name": "실증 프로젝트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "TER.security",
+    "label": "보안·침투·개인정보 파기 테스트",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "보안 취약점 점검 결과 보고서",
+     "모의해킹 결과 보고서",
+     "취약점 조치 결과 보고서",
+     "개인정보 보호 기술 검증 보고서",
+     "데이터 파기 확인서(샘플 점검)",
+     "로그 보안 점검 리포트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "TER-006",
+      "name": "다각도 보안 무결성 검증 및 침투 테스트 수행",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "TER.defect",
+    "label": "결함관리",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "TER-002",
+      "name": "결함관리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "TER.etc",
+    "label": "기타 테스트",
+    "ai_specific": false,
+    "top_lineages": 0,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "현장 현업 인력 사용성 검수 조서",
+     "단말기별 상호운용성 호환성 테스트 리포트",
+     "관련 산출물(테스트계획서",
+     "테스트결과서 등)",
+     "관련 산출물(사용자테스트 결과서 등)"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "TER-005",
+      "name": "재난 최일선 현장 인력 모바일 사용성 검수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달청입찰공고] AI서비스와 공공서비스 연계 기반 구축",
+      "req_id": "TER-01",
+      "name": "기능 테스트",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29586"
+     }
+    ]
+   }
+  ],
+  "SER": [
+   {
+    "id": "SER.general",
+    "label": "보안 일반·법령·지침",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 25,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서(보안관리계획)",
+     "점검결과표",
+     "해당사항 없음",
+     "보안서약서",
+     "사업수행계획서",
+     "점검 결과표"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SER-01",
+      "name": "보안관리 일반",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-001",
+      "name": "보안가이드라인 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.people_place",
+    "label": "참여인원·작업장소·매체·자료 보안(수행 보안)",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 24,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "보안확약서",
+     "출입관리대장",
+     "자료 인수인계 대장(또는 자료관리대장)",
+     "완전삭제 확인서(사진 등)",
+     "개인)",
+     "보안서약서(대표"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SER-04",
+      "name": "문서 및 자료 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-007",
+      "name": "자료 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.privacy",
+    "label": "개인정보 보호·처리위탁",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 13,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "비식별조치 결과서",
+     "개인정보보호교육결과서",
+     "개인정보파기확인서",
+     "개인정보",
+     "영상정보 보호방안",
+     "접근권한 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SER-07",
+      "name": "개인정보처리 위탁계약관리(개인정보 취급시 필수)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SER-001",
+      "name": "용역사업 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "SER.leak",
+    "label": "누출금지 대상정보·보안위규",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 22,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "해당사항 없음",
+     "보안관리 점검표",
+     "점검 결과",
+     "방문기록 대장",
+     "사무실점검 대장",
+     "자료반출입대장"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SER-02",
+      "name": "누출금지 대상정보 및 보안 위규 처리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-009",
+      "name": "누출금지 대상정보 및 보안 위규 처리 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.etc",
+    "label": "기타 보안",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 15,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "출입관리대장",
+     "인터넷 등 정보자원 접근 허용 신청서",
+     "결과보고서",
+     "활용가이드",
+     "정보보호계획서",
+     "보안교육 관리대장"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SER-009",
+      "name": "VDI 보안요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-004",
+      "name": "보안 요구사항 – 기술적 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.network",
+    "label": "네트워크·망 보안",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 21,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "정보시스템 관리대장",
+     "인터넷 접근 허용 신청서",
+     "보안관련 활동보고서",
+     "반출입대장",
+     "인터넷망 사용 보안대책",
+     "계정관리대장"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "SER-06",
+      "name": "네트워크 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-011",
+      "name": "네트워크 보안 대책",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.cloud",
+    "label": "클라우드 컴퓨팅 서비스 보안",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서",
+     "클라우드 보안 적용계획서",
+     "보안 적정성 증빙자료",
+     "보안 SLA(안)",
+     "공급망 보안관리계획서",
+     "가상환경 보안대책서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-018",
+      "name": "클라우드 보안관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-010",
+      "name": "클라우드 보안 기본원칙 및 도입 적정성 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.dev",
+    "label": "시스템·개발 보안·취약점",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 9,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "보안 취약점 점검 결과",
+     "보안취약점 조치 이행 결과",
+     "사업수행계획서",
+     "월간 운영보고서",
+     "보안관리계획서",
+     "사업결과보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-021",
+      "name": "소프트웨어(웹 포함) 개발보안 대책",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-005",
+      "name": "보안취약점 점검 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.monitor",
+    "label": "보안관제·로그·침해사고 대응",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "정기(월)보안관제 운영보고서",
+     "보안관제 비상연락망",
+     "서비스수준협약서(SLA)",
+     "로그관리정책서",
+     "감사자료 목록",
+     "보안관제 운영계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-033",
+      "name": "보안 로그 통합 분석 및 침해사고 대응 체계",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-013",
+      "name": "감사로그 보관 및 보안관제 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.db",
+    "label": "DB 접근권한·데이터 암호화",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "암호화 적용 명세서(알고리즘 및 구간 포함)",
+     "DB 접근 권한 관리 대장",
+     "암호키 관리 운영 지침서",
+     "접근통제 정책서 권한관리 설계서",
+     "통신 보안 설계서",
+     "에듀테크 SP 연계 표준 프레임워크 문서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-025",
+      "name": "데이터 암호화 및 비인가 접근통제 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-011",
+      "name": "접근통제 강화 및 계정관리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.auth",
+    "label": "사용자 인증·계정관리",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "관리자 직무 분리 및 권한 부여 명세서",
+     "관리자 작업 승인 절차서",
+     "보안 서약서",
+     "관리자 보안관리 계획서",
+     "내부 플랫폼 보안 점검 결과보고서",
+     "시스템별 보안 설정 점검표"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-029",
+      "name": "관리 권한 오남용 방지를 위한 관리적 보안 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.genai_measure",
+    "label": "생성형 AI 서비스 보안대책",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "보안 대책 조치 항목 별 증빙 자료"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "SER-007",
+      "name": "생성형 AI 서비스 구축 관련 보안 대책",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "SER.genai_threat",
+    "label": "생성형 AI 보안위협·개인정보(필터링·유노출 방지)",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 보안 가이드라인",
+     "개인정보 필터링 테스트 결과서",
+     "개인정보 보호조치 설계서",
+     "접근권한 관리대장",
+     "접속기록 관리방안",
+     "개인정보 처리 점검결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "SER-008",
+      "name": "개인정보 필터링 및 유·노출 방지 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "SER.guardrail",
+    "label": "AI 가드레일·프롬프트 인젝션 방어",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 가드레일 설정 및 프롬프트 정책 정의서",
+     "유해 콘텐츠 필터링 규칙 목록"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-030",
+      "name": "AI 가드레일 수립 및 답변 안전성 통제",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.llm_leak",
+    "label": "외부 LLM API 정보유출 방지·DLP",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "인프라 상세 설계서(VPC",
+     "ACG 구성도 포함)",
+     "개인정보 비식별화 처리 기술 명세서",
+     "프롬프트 보안 정책 정의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-015",
+      "name": "NCP 기반 망 분리 및 AI 데이터 유출 방지(DLP)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.model_protect",
+    "label": "모델·지식베이스 역추출 방어·지재권 보호",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 자산 보안 관리 지침서",
+     "프롬프트 인젝션 방어 테스트 결과서",
+     "모델 접근 감사 로그 리포트"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-032",
+      "name": "AI 모델 및 프롬프트 지적재산권 보호",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.watermark",
+    "label": "AI 생성 콘텐츠 워터마킹·출처 추적",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-041",
+      "name": "AI 생성 콘텐츠 워터마킹 및 출처 추적 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.cost_abuse",
+    "label": "비용 기반 서비스 통제·부정사용 방지",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "비용 통제 및 이상 호출 대응 정책 정의서",
+     "API 인증 키 관리 명세서",
+     "예산 소진 시나리오별 대응 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "SER-035",
+      "name": "비용 기반 서비스 통제 및 부정 사용 방지 체계 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "SER.krmf",
+    "label": "K-RMF(국방) 보안통제 이행",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "보안요구사항 이행계획서",
+     "K-RMF 적용기준 관리대장",
+     "변경영향 검토 및 조치결과서",
+     "보안통제항목 이행관리표",
+     "보안통제항목 변경",
+     "예외 요청자료"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "SER-004",
+      "name": "K-RMF 적용 - 보안통제항목 이행관리 및 변경·예외",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   }
+  ],
+  "QUR": [
+   {
+    "id": "QUR.reliability",
+    "label": "신뢰성·가용성·백업",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 13,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "테스트(단위",
+     "성능) 계획서 및 결과서",
+     "수행계획서",
+     "오류 보고서",
+     "주간업무보고서",
+     "월간업무보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-001",
+      "name": "서비스 연속성 확보를 위한 가용성 품질 기준",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "QUR-005",
+      "name": "품질 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "QUR.understand",
+    "label": "이해 용이성·사용성·학습성",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "변경관리대장",
+     "관리자 매뉴얼",
+     "화면설계서",
+     "사용자 매뉴얼",
+     "UX 설계서",
+     "사용자"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-004",
+      "name": "보편적 정보 접근성 및 사용성 품질 기준",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "QUR-004",
+      "name": "사용성 보장",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "QUR.general",
+    "label": "품질관리 일반·방안",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "주간업무보고서",
+     "월간업무보고서",
+     "품질관리 계획서",
+     "품질 검토 결과서",
+     "품질 검토 결과서  보안 요구사항",
+     "라이브러리"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "QUR-001",
+      "name": "품질관리 방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "QUR-02",
+      "name": "기술품질 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "QUR.db",
+    "label": "DB 품질관리 계획",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "데이터베이스 품질관리계획",
+     "결과서",
+     "웹접근성",
+     "취약점",
+     "호환성 점검및조치결과서",
+     "행정DB의 데이터품질관리 계획(제안서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-002",
+      "name": "지식 자산 보존을 위한 데이터 관리 및 정합성 품질",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "QUR-003",
+      "name": "DB 품질관리 계획 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "QUR.etc",
+    "label": "기타 품질(보안성·산출물·표준화 등)",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 20,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "QA검토계획",
+     "결과서",
+     "품질보증계획서(사업수행계획서 포함)",
+     "품질보증결과서",
+     "인수테스트 결과",
+     "웹접근성"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-005",
+      "name": "운영 효율성 및 통합 모니터링 품질",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "QUR-007",
+      "name": "산출물 관리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "QUR.maint",
+    "label": "유지관리성·이식성·확장성·변경처리",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "품질보증계획서",
+     "품질보증결과서",
+     "수행계획서",
+     "시스템 아키텍처 설계서",
+     "API 명세서",
+     "모듈 간 결합도 분석서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-006",
+      "name": "유연한 기술 대응을 위한 시스템 확장성 품질 기준",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "QUR-002",
+      "name": "변경 요구 및 변경 처리 절차",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "QUR.ai",
+    "label": "AI 답변 신뢰성·안전성·평가 정확도 품질",
+    "ai_specific": true,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 4,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "AI 모델 성능평가서",
+     "모델 운영관리 방안",
+     "품질관리계획서",
+     "표준정의서",
+     "품질점검 결과서",
+     "확산가이드"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "QUR-003",
+      "name": "AI 답변의 신뢰성 및 안전성 품질 기준",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고](재공고) 2026년 재정성과관리 AI 구축",
+      "req_id": "QUR-01",
+      "name": "검토의견 부합성 및 평가 정확도",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29575"
+     }
+    ]
+   },
+   {
+    "id": "QUR.improve",
+    "label": "품질향상 방안",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "품질관리 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "QUR-002",
+      "name": "품질향상 방안 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "QUR-004",
+      "name": "품질향상 방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "QUR.manual",
+    "label": "매뉴얼 작성",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사용자 매뉴얼",
+     "운영자 매뉴얼"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "QUR-010",
+      "name": "매뉴얼 작성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "QUR.oss",
+    "label": "오픈소스 품질·라이선스",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "오픈소스 품질 점검 보고서",
+     "라이선스 검증 포함 품질관리 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "QUR-009",
+      "name": "오픈소스 품질 및 라이선스 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     }
+    ]
+   }
+  ],
+  "COR": [
+   {
+    "id": "COR.tech_std",
+    "label": "기술표준·표준지침·표준프레임워크",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 15,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "지침 준수 점검표",
+     "표준 정의서",
+     "시스템설계서",
+     "개발표준가이드",
+     "표준적합성검증결과서",
+     "사업수행계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "COR-006",
+      "name": "국방정보화표준 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-004",
+      "name": "기술 표준 및 상호 운용성 제약",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "COR.tech_plan",
+    "label": "기술적용계획 준수·결과표",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 12,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "기술적용계획표",
+     "기술적용계획서",
+     "사업수행계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "COR-06",
+      "name": "기술적용결과표 작성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "COR-003",
+      "name": "기술적용 계획 준수 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "COR.etc",
+    "label": "기타 제약(감리 대응·제출서류 등)",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 17,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "윤용문",
+     "Youngsoo",
+     "zenodo.org",
+     "records",
+     "사업수행계획서",
+     "사업 산출물"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-015",
+      "name": "기술 이전 및 운영 자립도 확보 제약",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "COR-007",
+      "name": "데이터 표준화 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "COR.rules",
+    "label": "사업 공통 규정 준수",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-001",
+      "name": "사업관련 일반 제약사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "COR-001",
+      "name": "사업관련 공통 규정 준수 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "COR.web",
+    "label": "웹 접근성·웹 표준·웹 취약점·총량제",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 12,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "웹사이트 품질진단 결과",
+     "취약점 점검 결과보고서",
+     "취약점 점검 결과 조치내역서",
+     "웹 접근성 인증",
+     "웹 접근성 점검결과보고서",
+     "모바일웹 호환성 진단결과보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-006",
+      "name": "웹 표준 등 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-008",
+      "name": "웹사이트 웹표준 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.subcontract",
+    "label": "하도급 관리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "하도급계약 준수실태 보고서",
+     "하도급계약준수실태보고서",
+     "사업수행계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-001",
+      "name": "하도급 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-003",
+      "name": "하도급 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.ip",
+    "label": "저작권·지식재산권·임치",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "지식재산권 관련 협의자료",
+     "기술자료 임치 관련 자료",
+     "산출물 목록 및 권리관계 확인자료",
+     "사업수행계획서",
+     "저작권 이용 계획서",
+     "콘텐츠 라이선스 목록"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "COR-004",
+      "name": "저작권 및 지식재산권 보호 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-008",
+      "name": "지식재산권‧임치 관련 지침의 준수 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "COR.workplace",
+    "label": "작업장소 상호협의·원격지 개발",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업장 운영 계획서",
+     "사업수행계획서  프로젝트 관리 요구사항"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "COR-005",
+      "name": "작업장소 상호협의 결정 및 원격지 개발 활성화 요구 사항 상세 설명",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]공공SW AI 책임형 발주관리 플랫폼",
+      "req_id": "COR-011",
+      "name": "작업장소 상호협의 결정 및 원격지 개발 활성화",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29396"
+     }
+    ]
+   },
+   {
+    "id": "COR.irm",
+    "label": "정보자원 효율적 관리",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "기능명세서",
+     "운영성과 측정결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-007",
+      "name": "정보자원의 효율적 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-010",
+      "name": "정보자원의 효율적 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.sw_reuse",
+    "label": "SW 산출물 활용촉진·공동활용·반출",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "지식재산권 및 성과물 목록",
+     "저작권 준수 확약서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-009",
+      "name": "SW 산출물 활용 촉진",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-012",
+      "name": "SW 산출물 활용촉진",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.grade",
+    "label": "정보시스템 등급제",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "정보시스템 등급 분류 검토서",
+     "급별 관리방안",
+     "운영관리계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-014",
+      "name": "정보시스템 등급제 준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-011",
+      "name": "정보시스템 등급제",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "COR.swinfo",
+    "label": "SW 사업정보 제출",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "SW사업정보 제출자료",
+     "SW사업정보 제출 확인자료",
+     "기능점수 산정",
+     "검증 지원자료",
+     "단계별 산출물 목록",
+     "장비 설치계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-009",
+      "name": "SW사업정보 저장소 데이터 작성 및 제출",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-012",
+      "name": "SW 사업정보 제출",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "COR.review",
+    "label": "과업심의위원회 운영",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-013",
+      "name": "과업심의위원회 운영",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-019",
+      "name": "과업심의위원회 운영",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.safety",
+    "label": "안전보건관리",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-014",
+      "name": "안전보건관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-021",
+      "name": "안전보건관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.security",
+    "label": "용역업체 정보보호·보안 준수",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     " 사업추진 보안대책",
+     "대표자(협력업체 포함) 보안서약서",
+     "보안관리책임자 지정 내역서",
+     "용역참여자 보안서약서",
+     "장비 등에 대한 물리적",
+     "관리적"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-002",
+      "name": "법·제도 및 공공 가이드라인 준수 제약",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "COR-002",
+      "name": "용역업체 정보보호 및 보안준수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "COR.oss_msa",
+    "label": "오픈소스·MSA 등 아키텍처 제약",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "시스템설계서",
+     "시스템아키텍처설계서",
+     "개발표준가이드",
+     "오픈소스목록(라이선스현황표)",
+     "보안취약점점검결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "COR-01",
+      "name": "마이크로서비스 아키텍처",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "COR-001",
+      "name": "개발방법론",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "COR.dokdo",
+    "label": "동해·독도 표기 오류 재발 방지",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "산출물 표기 점검 결과",
+     "오류 조치 결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-015",
+      "name": "동해·독도 표기 오류 재발 방지",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "COR.std_output",
+    "label": "표준산출물 생성·관리",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "산출물 목록 및 제출계획",
+     "단계별 산출물",
+     "산출물 변경이력표",
+     "최종 산출물 일체"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-013",
+      "name": "표준산출물 생성 및 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "COR.cloud_data",
+    "label": "클라우드 이용·데이터 처리 제약",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "현행시스템 분석서",
+     "인프라 구성도",
+     "자원산정서",
+     "데이터 이관계획서",
+     "데이터 제공방식 설계서",
+     "성능시험계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-07",
+      "name": "클라우드 이용 및 데이터 처리 제약 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "COR.privacy",
+    "label": "개인정보 처리 요건",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "000",
+     "000원",
+     "결과 부분적용",
+     "응용기술",
+     "개인정보 처리방침",
+     "개인정보 보호 조치 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "COR-005",
+      "name": "개인정보 처리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "COR.budget",
+    "label": "총사업비·예산 범위 제약",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "예산 집행 세부 계획서",
+     "클라우드",
+     "API 비용 추산 및 통제 보고서",
+     "자원 투입 산출 내역서",
+     "솔루션 도입",
+     "교체 협의서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "COR-003",
+      "name": "총사업비 범위 내 구축 및 운영 예산 제약",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   }
+  ],
+  "PMR": [
+   {
+    "id": "PMR.method",
+    "label": "사업관리 일반·방법론·전략",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 14,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서",
+     "제안서",
+     "위험관리대장",
+     "요구사항 정의서",
+     "요구사항 추적표",
+     "검토보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PMR-001",
+      "name": "사업관리 방법",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PMR-001",
+      "name": "사업수행관리 일반",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PMR.schedule",
+    "label": "일정·진도 관리",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 18,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "월간보고서",
+     "단계별 산출물(공유 드라이브)",
+     "착수계",
+     "업무별 실행계획․실적보고서",
+     "주간보고서 월간 보고서",
+     "수시보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "PMR-003",
+      "name": "투입인력 관리 및 일정계획",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-019",
+      "name": "사업진도 및 일정관리 등 업무수행 조건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PMR.output",
+    "label": "산출물·형상 관리",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 13,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "수시보고서",
+     "사업수행계획서",
+     "분야별 산출물",
+     "산출물 작성 가이드 라인",
+     "프로그램 명세서",
+     "소스코드 원본"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-009",
+      "name": "산출물 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-012",
+      "name": "산출물 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.risk",
+    "label": "위험·이슈 관리",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "요구사항추적표",
+     "위험관리대장",
+     "품질보증 계획서 및 결과보고서",
+     "위험관리 대장",
+     "이슈관리대장",
+     "서비스 수준 협약서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-018",
+      "name": "비상대책 방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PMR-019",
+      "name": "위험관리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PMR.inspect",
+    "label": "검수·검사",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 10,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "산출물 목록 참조",
+     "검수요청서(검수계획서 포함)",
+     "검사기준서",
+     "검사결과서",
+     "검사계획서",
+     "검수 관련 증빙 내용"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-007",
+      "name": "검수",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-016",
+      "name": "검수 및 검사",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.req",
+    "label": "요구사항·범위·변경 관리",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서",
+     "과업변경요청서",
+     "변경요청서",
+     "사업수행 계획서 내 (프로젝트관리계획서",
+     "요구사항정의서",
+     "요구사항추적표"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-013",
+      "name": "변경 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PMR-005",
+      "name": "과업내용 변경",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PMR.report",
+    "label": "보고·의사소통·자문",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 16,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "월간보고서",
+     "보고회 개최",
+     "결과 보고",
+     "완료보고서",
+     "사업수행계획서",
+     "결과보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-011",
+      "name": "보고관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-009",
+      "name": "보고 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.people",
+    "label": "투입인력·조직(변경관리 포함) ※FP 사업은 요구 제한",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 12,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행계획서",
+     "수행 조직도",
+     "인력변경요청서",
+     "착수계",
+     "사업관리문서(이하동일)",
+     "월간 투입인력 현황 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]강원 AI 소상공인 안심경영 지원 서비스",
+      "req_id": "PMR-006",
+      "name": "투입인력 변경관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29423"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-002",
+      "name": "조직 운영 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.subcontract",
+    "label": "하도급·공동수급 관리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 11,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "하도급 대금지급 비율 명세서",
+     "프로젝트 인력 변경 신청서",
+     "하도급계약준수실태보고서",
+     "하도급대금지급확인서",
+     "사업수행계획서",
+     "소프트웨어 사업 하도급 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-004",
+      "name": "하도급 관리방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PMR-08",
+      "name": "하도급 관리방안",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     }
+    ]
+   },
+   {
+    "id": "PMR.quality",
+    "label": "품질 관리",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "품질보증계획서",
+     "수행조직 변경 영향검토서",
+     "인수인계 계획서",
+     "품질저하 방지대책",
+     "품질관리계획서",
+     "사업수행계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PMR-006",
+      "name": "수행조직 변경 시 품질관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PMR-014",
+      "name": "품질 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "PMR.security",
+    "label": "수행 보안관리(인원·사무실·매체·네트워크)",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 6,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "정보시스템 관리대장",
+     "보안서약서",
+     "보안확약서",
+     "출입관리대장",
+     "장비 반출입 대장",
+     "휴대용 저장매체 관리대장"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-012",
+      "name": "누출금지 대상정보 및 보안 위규 처리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-014",
+      "name": "보안 관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.etc",
+    "label": "기타 관리",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 16,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "착수계 관련 서류",
+     "요약본)",
+     "사업결과보고서(상세본",
+     "결과물DVD",
+     "사업수행계획서",
+     "바이오정보 비밀번호는 단방향 암호화"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-017",
+      "name": "작업장소 상호 협의",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PMR-019",
+      "name": "기술구조 및 아키텍처 설계관리",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "PMR.fp",
+    "label": "기능점수(FP) 검증 및 제출",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 5,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "기능점수 산정서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-020",
+      "name": "기능점수(FP) 검증 및 제출",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-018",
+      "name": "기능점수(FP) 검증 및 제출",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PMR.staged",
+    "label": "단계별 배포·시범운영 런칭",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "파일럿 테스트(시범운영) 계획(안)"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-008",
+      "name": "단계적/점진적 서비스(시범운영) 런칭(Pilot Test)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-001",
+      "name": "단계별 서비스 배포",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PMR.env",
+    "label": "개발환경 구성",
+    "ai_specific": false,
+    "top_lineages": 2,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PMR-008",
+      "name": "개발환경 구축",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-006",
+      "name": "개발환경 구성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PMR.irm",
+    "label": "범정부 정보자원관리시스템(IRM) 현행화",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "정보시스템 정보자원 현황"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]경상북도 지방소멸 위기 극복을 위한 주민케어 AI 서비스",
+      "req_id": "PMR-017",
+      "name": "범정부 정보자원관리시스템(IRM) 정보자원 현행화 요구사항",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29402"
+     }
+    ]
+   },
+   {
+    "id": "PMR.token_budget",
+    "label": "예산 집행·토큰 사용량 관리",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사업수행 계획서 내 (프로젝트관리계획서",
+     "요구사항정의서",
+     "요구사항추적표",
+     "프로젝트범위기술서) 포함",
+     "변경요청서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PMR-006",
+      "name": "예산 집행 및 토큰 사용량 관리 계획 수립",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PMR.model_change",
+    "label": "형상·모델 변경관리",
+    "ai_specific": true,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "형상관리 매뉴얼",
+     "변경관리대장",
+     "배포계획서",
+     "영향도 분석서",
+     "롤백계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PMR-021",
+      "name": "형상변경 및 모델변경 관리 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   }
+  ],
+  "PSR": [
+   {
+    "id": "PSR.edu",
+    "label": "교육 지원·교육자료(AI 활용 교육 포함)",
+    "ai_specific": false,
+    "top_lineages": 5,
+    "top_lineages_total": 6,
+    "all_lineages": 15,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "교육계획서",
+     "사용자",
+     "교육훈련계획서",
+     "준공검사확인서",
+     "교육결과서",
+     "결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-001",
+      "name": "교육훈련 지원",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고] 디지털배움터 플랫폼 AI 실습 기능 개발",
+      "req_id": "PSR-002",
+      "name": "교육자료 제작",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29619"
+     }
+    ]
+   },
+   {
+    "id": "PSR.warranty",
+    "label": "하자보수",
+    "ai_specific": false,
+    "top_lineages": 4,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "하자보수계획서",
+     "운영 및 하자보수 계획서",
+     "무상 하자보수 계획서",
+     "분기별 정기 예방 점검 보고서",
+     "사업수행계획서",
+     "긴급 비상 연락망 프로세스 가이드"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-006",
+      "name": "하자보수 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     },
+     {
+      "rfp": "[사전규격공개] AI 기반 집중호우·태풍 대응서비스 구축 및 실증(인제, 영천, 부산)",
+      "req_id": "PSR-001",
+      "name": "무상 하자보수 및 기술지원",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29549"
+     }
+    ]
+   },
+   {
+    "id": "PSR.etc",
+    "label": "기타 지원(의견수렴·보안교육·근무환경 등)",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 19,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과 부분적용",
+     "▲법정기한內 하도급대금 지급 의무",
+     "이메일(감사실장)",
+     "제보자의 인적사항(성명",
+     "연락처 등)이 허위이거나",
+     "각각 구성 요원과 참여 조직 간 역할"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-004",
+      "name": "개발환경 및 장비 구성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-005",
+      "name": "근무환경 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PSR.ops",
+    "label": "운영 지원체계·장애처리·운영 사업자 협업",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 8,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과 부분적용",
+     "어음 등)",
+     "㉯ 지급시기",
+     "㉰ 지급률 (선금",
+     "중도금",
+     "㉰일치 여부 무관) ㉮"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰(재공고)]인공지능(AI) Agent 기반의 범정부『심사·심의·검토』업무 지원 시스템 개발",
+      "req_id": "PSR-01",
+      "name": "시스템 운용환경 조건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29510"
+     },
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-007",
+      "name": "시스템 운영관리 체계 수립 및 운영 지원",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "PSR.transfer",
+    "label": "기술이전·인계인수",
+    "ai_specific": false,
+    "top_lineages": 3,
+    "top_lineages_total": 6,
+    "all_lineages": 7,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과 부분적용",
+     "국가의 방위계획 및 정보활동",
+     "기술이전계획서",
+     "시스템 이관계획서",
+     "데이터 관리 매뉴얼",
+     "초기 운영 안정화 보고서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-003",
+      "name": "기술이전 및 지원",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     },
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-010",
+      "name": "기술이전",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PSR.stabilize",
+    "label": "안정화 지원",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "품질관리 계획서",
+     "안정화 지원 계획서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-006",
+      "name": "안정화 지원",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "PSR.manual",
+    "label": "매뉴얼",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 3,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "사용자 매뉴얼",
+     "운영자 매뉴얼",
+     "매뉴얼 동영상",
+     "리스크관리대장",
+     "학습데이터 생성메뉴얼",
+     "학습모델별 검사결과서"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달청입찰공고] 국방 지능형 플랫폼 고도화 구축",
+      "req_id": "PSR-005",
+      "name": "매뉴얼 작성",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29742"
+     }
+    ]
+   },
+   {
+    "id": "PSR.swinfo",
+    "label": "SW 사업정보 제출",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "SW사업정보 산출물"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-011",
+      "name": "SW 사업정보 제출",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PSR.promo",
+    "label": "홍보·홍보물",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 2,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과 부분적용",
+     "바이오정보 비밀번호는 단방향 암호화",
+     "통합 테스트",
+     "시스템 테스트",
+     "사업진도",
+     "사업수행시 보안을 관리하는 방법"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-004",
+      "name": "홍보물 제작 등 지원 요건",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   },
+   {
+    "id": "PSR.copyright",
+    "label": "저작권 책임",
+    "ai_specific": false,
+    "top_lineages": 1,
+    "top_lineages_total": 6,
+    "all_lineages": 1,
+    "all_lineages_total": 27,
+    "common_deliverables": [
+     "결과 부분적용",
+     "바이오정보 비밀번호는 단방향 암호화",
+     "통합 테스트",
+     "시스템 테스트",
+     "사업진도",
+     "사업수행시 보안을 관리하는 방법"
+    ],
+    "examples": [
+     {
+      "rfp": "[조달입찰공고]지방세 AI 상담 서비스",
+      "req_id": "PSR-012",
+      "name": "저작권의 책임",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=78336&bcIdx=29433"
+     }
+    ]
+   }
+  ]
+ }
+}
