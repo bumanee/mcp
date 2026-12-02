@@ -9,4 +9,21 @@
 
 두 서버는 같은 기능 카탈로그를 써서, 같은 기능 선택을 넣으면 같은 `selection_id`가 나오고 FP 기능목록과 요구사항이 1:1로 맞습니다. 설치·실행·환경변수는 각 폴더의 README를 보세요.
 
+## 설치 없이 쓰기
+claude.ai·ChatGPT의 커스텀 커넥터에 아래 주소를 넣으면 됩니다(로그인 불필요, 공개 상한 적용).
+
+| 서버 | 커넥터 주소 |
+|---|---|
+| AI 예산 산정 | `https://ai-budget-mcp.vercel.app/mcp` |
+| 상세 RFP 작성 | `https://rfp-detail-mcp.vercel.app/mcp` |
+
+## PC에서 실행
+```bash
+uvx --from "git+https://github.com/bumanee/mcp.git#subdirectory=ai-budget-mcp" ai-budget-mcp
+uvx --from "git+https://github.com/bumanee/mcp.git#subdirectory=rfp-detail-mcp" rfp-detail-mcp
+```
+
+## 현재 공개 범위
+서버 실행에 필요한 코드·데이터·문서는 모두 포함돼 있습니다. 테스트(`tests/`)와 분석 스크립트는 추후 추가합니다.
+
 > 결과는 담당자 검토용 초안이며 공식 대가산정·과업심의 결과를 대체하지 않습니다.

@@ -37,7 +37,7 @@ https://ai-budget-mcp.vercel.app/mcp
 메뉴 이름과 위치는 두 서비스의 업데이트·요금제·관리자 설정에 따라 다를 수 있습니다. 회사·기관 계정이면 커스텀 커넥터가 막혀 있을 수 있습니다.
 
 ### 상세 RFP 작성 MCP(rfp-detail-mcp)와 함께 쓰기
-[상세 RFP 작성 MCP(rfp-detail-mcp)](https://gitlab.aigov.go.kr/bumanee/rfp-detail-mcp) 커넥터도 함께 연결하면 한 대화에서 예산과 상세 RFP를 같이 만들 수 있습니다. 두 서버는 따로 있고, AI가 한 대화 안에서 둘을 차례로 부릅니다. 하나만 연결해도 각각 그대로 쓸 수 있습니다.
+[상세 RFP 작성 MCP(rfp-detail-mcp)](../rfp-detail-mcp/) 커넥터도 함께 연결하면 한 대화에서 예산과 상세 RFP를 같이 만들 수 있습니다. 두 서버는 따로 있고, AI가 한 대화 안에서 둘을 차례로 부릅니다. 하나만 연결해도 각각 그대로 쓸 수 있습니다.
 
 1. 사업계획서를 첨부하고 "예산과 상세 RFP를 함께 만들어 줘"라고 합니다.
 2. AI가 기능 목록을 한 번 고르고, **같은 목록을 두 서버에 그대로** 넣습니다. 두 서버가 같은 기능 카탈로그를 써서 예산의 FP 기능목록과 요구사항이 1:1로 맞습니다.
@@ -208,7 +208,7 @@ FP 기능목록과 AI 과업을 LLM이 직접 쓰면, 같은 계획서라도 LLM
 
 | 파일 | 내용 | 원문 대조 |
 |---|---|---|
-| `standards_2026.json` | FP 단가·가중치·규모보정·보정계수·이윤·제경비·기술료·유지관리 요율·상용SW 등급 요율·하자보수 기간 | 「SW사업 대가산정 가이드(2025년 개정판)」와 대조 완료 — [docs/guide_check_2025.md](docs/guide_check_2025.md) |
+| `standards_2026.json` | FP 단가·가중치·규모보정·보정계수·이윤·제경비·기술료·유지관리 요율·상용SW 등급 요율·하자보수 기간 | 「SW사업 대가산정 가이드(2025년 개정판)」와 대조 완료 — `docs/guide_check_2025.md`(공개 저장소에는 추후 추가) |
 | `jobs_2026.json` | SW기술자 평균임금 17개 직무(월·일·시간, 25/75 백분위수, 포함직무) | KOSA 「2026년 적용 SW기술자 평균임금」(2025.12.19 공표)과 대조 완료 |
 | `assumptions_default.json` | 클라우드·GPU·토큰 **가정 단가**(특정 사업자·제품과 무관), 기본 자원 목록 | 가정값 — 견적으로 교체 |
 
@@ -218,11 +218,11 @@ FP 기능목록과 AI 과업을 LLM이 직접 쓰면, 같은 계획서라도 LLM
 
 ## 개발자·운영자용
 ### 로컬 실행 (계산·파일 생성을 PC에서)
-Python 3.10 이상과 [uv](https://docs.astral.sh/uv/)가 필요합니다. 저장소가 비공개인 동안은 GitLab 로그인이 된 PC에서만 받을 수 있습니다.
+Python 3.10 이상과 [uv](https://docs.astral.sh/uv/)가 필요합니다. 소스는 [bumanee/mcp](https://github.com/bumanee/mcp)의 `ai-budget-mcp/` 폴더입니다.
 
 **Claude Code**
 ```bash
-claude mcp add ai-budget --scope user -- uvx --from git+https://gitlab.aigov.go.kr/bumanee/ai-budget-mcp.git ai-budget-mcp
+claude mcp add ai-budget --scope user -- uvx --from "git+https://github.com/bumanee/mcp.git#subdirectory=ai-budget-mcp" ai-budget-mcp
 ```
 **Claude Desktop** (`claude_desktop_config.json`)
 ```json
@@ -230,15 +230,15 @@ claude mcp add ai-budget --scope user -- uvx --from git+https://gitlab.aigov.go.
   "mcpServers": {
     "ai-budget": {
       "command": "uvx",
-      "args": ["--from", "git+https://gitlab.aigov.go.kr/bumanee/ai-budget-mcp.git", "ai-budget-mcp"]
+      "args": ["--from", "git+https://github.com/bumanee/mcp.git#subdirectory=ai-budget-mcp", "ai-budget-mcp"]
     }
   }
 }
 ```
 **저장소에서 바로 쓰기**
 ```bash
-git clone https://gitlab.aigov.go.kr/bumanee/ai-budget-mcp.git
-cd ai-budget-mcp
+git clone https://github.com/bumanee/mcp.git
+cd mcp/ai-budget-mcp
 uv venv && uv pip install -e ".[dev]"
 claude mcp add ai-budget --scope user -- /경로/ai-budget-mcp/.venv/Scripts/ai-budget-mcp.exe   # macOS·Linux: .venv/bin/ai-budget-mcp
 ```
@@ -270,9 +270,11 @@ npx vercel deploy --prod
 
 - 다운로드 링크: 입력 프로젝트를 압축해 토큰에서 유도한 키로 **암호화**(Fernet, 1시간 유효)한 값을 주소에 담습니다. 서버는 링크를 받을 때마다 엑셀을 다시 만들 뿐 저장하지 않으며, 로그에도 암호문만 남습니다.
 - 입력 상한: 요청 본문 5MB, 기능 2,000행, 과업 500행, 과업당 M/M 1,000.
-- 로컬에서 원격 모드 시험: `ai-budget-mcp --transport http --host 127.0.0.1 --port 8000`. 컨테이너는 `Dockerfile` 참조.
+- 로컬에서 원격 모드 시험: `ai-budget-mcp --transport http --host 127.0.0.1 --port 8000`.
 
 ### 테스트
+> 공개 저장소에는 `tests/` 폴더가 아직 없습니다(추후 추가). 아래는 테스트 구성입니다.
+
 ```bash
 uv run pytest
 ```

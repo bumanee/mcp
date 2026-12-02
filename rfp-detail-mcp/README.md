@@ -38,7 +38,7 @@ https://rfp-detail-mcp.vercel.app/mcp
 메뉴 이름과 위치는 두 서비스의 업데이트·요금제·관리자 설정에 따라 다를 수 있습니다. 회사·기관 계정이면 커스텀 커넥터가 막혀 있을 수 있습니다.
 
 ### 예산 산정 MCP(ai-budget-mcp)와 함께 쓰기
-[예산 산정 MCP(ai-budget-mcp)](https://gitlab.aigov.go.kr/bumanee/ai-budget-mcp) 커넥터도 함께 연결하면 한 대화에서 예산과 상세 RFP를 같이 만들 수 있습니다. 두 서버는 따로 있고, AI가 한 대화 안에서 둘을 차례로 부릅니다. 하나만 연결해도 각각 그대로 쓸 수 있습니다.
+[예산 산정 MCP(ai-budget-mcp)](../ai-budget-mcp/) 커넥터도 함께 연결하면 한 대화에서 예산과 상세 RFP를 같이 만들 수 있습니다. 두 서버는 따로 있고, AI가 한 대화 안에서 둘을 차례로 부릅니다. 하나만 연결해도 각각 그대로 쓸 수 있습니다.
 
 1. 사업계획서를 첨부하고 "예산과 상세 RFP를 함께 만들어 줘"라고 합니다.
 2. AI가 기능 목록을 한 번 고르고, **같은 목록을 두 서버에 그대로** 넣습니다. 두 서버가 같은 기능 카탈로그를 써서 예산의 FP 기능목록과 요구사항이 1:1로 맞습니다.
@@ -129,6 +129,7 @@ https://rfp-detail-mcp.vercel.app/mcp
 ## 개발자·운영자용
 ### 로컬 실행 (초안 생성·파일 저장을 PC에서)
 ```
+git clone https://github.com/bumanee/mcp.git && cd mcp/rfp-detail-mcp
 python -m venv .venv && .venv\Scripts\pip install -e .[dev]
 .venv\Scripts\rfp-detail-mcp                      # stdio
 .venv\Scripts\rfp-detail-mcp --transport http     # http://127.0.0.1:8000/mcp (로컬은 접근 제어 없음)
@@ -147,6 +148,8 @@ python -m venv .venv && .venv\Scripts\pip install -e .[dev]
 | `RFP_DETAIL_ALLOWED_HOSTS` · `RFP_DETAIL_PUBLIC_BASE_URL` | Vercel 밖에서 운영할 때 허용 호스트·링크 주소 |
 
 ### 테스트
+> 공개 저장소에는 `tests/` 폴더가 아직 없습니다(추후 추가).
+
 ```
 .venv\Scripts\python -m pytest -q
 ```
